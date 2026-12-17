@@ -1,0 +1,1 @@
+# homework-next-js-intrnetMagazin
